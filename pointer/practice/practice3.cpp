@@ -12,4 +12,12 @@ int main()
     int *j = &i;
     update(j);
     cout << *j << endl;
+
+    int first = 110;
+    int *p = &first;
+    int **q = &p;
+    // int second = (**q)++ + 9;
+    int second = (**q)++;
+
+    cout << first << " " << second << endl;
 }

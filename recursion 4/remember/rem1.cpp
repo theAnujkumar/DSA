@@ -13,3 +13,25 @@
     int ans = arr[0] + remainingPart;
     arr+1  , size-1  , index+1,-1
 */
+
+// int sum(int index , vector<int> &arr)
+// {
+//     if(index >= arr.size())
+//     {
+//         return 0;
+//     }
+//     else{
+//         return arr[index] + sum(index+1,arr);
+//         // f(0,arr) = arr[0] + f(1,arr)
+//     }
+// }
+
+// int sumArrayRecursion(vector<int> &arr , int size , int index=0)
+// {
+//     if(index == size)
+//     {
+//         return 0;
+//     }
+
+//     return arr[index] + sumArrayRecursion(arr,size,index+1);
+// }

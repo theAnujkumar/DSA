@@ -2,6 +2,7 @@
 //  in char , string 
 //  in function , pointer , double pointer
 //  how increment and decrement works like ->  (*a)++  , (**p)--  , (++q)
+// main focous on * and & this would decide which variable would update or not
 
 /*
 int num = 2;
@@ -55,6 +56,15 @@ cout << "address of first memory " << arr << endl;
     
     // print only particular char of string
     cout << *c << endl;
+
+    // qus
+    char arr1[] = "abcde";
+    //                      in case of char array print whole string 
+    char *p2 = &arr1[0];
+    cout << p2 << endl;
+
+    p2++;
+    cout << p2 << endl;         // print after a i.e.. bcde
 */
 
 /*
@@ -81,5 +91,9 @@ int first = 110;
     int **q = &p;
     int second = (**q)++ + 9;
 
+    // this line update only **q = first value not for second value so 110+9 = 119
+
     cout << first << " " << second << endl;
+
+    main focous on * and & this would decide which variable would update or not
 */
