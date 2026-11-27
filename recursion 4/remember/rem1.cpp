@@ -35,3 +35,11 @@
 
 //     return arr[index] + sumArrayRecursion(arr,size,index+1);
 // }
+
+/*
+    in subsets , see how this work which element to take or eliminate
+    exclude , include
+
+    // do backtracking so that in start we get " " 
+        output.pop_back();
+*/

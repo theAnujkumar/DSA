@@ -30,7 +30,36 @@ Super Important Patterns (Yaad rakhna)
         
 */
 
+
 /*
+            k node reverse
+    // step 1 = k node reverse
+    Node* prev = NULL;
+    Node* curr = head;
+    Node* next = NULL;
+    int cnt = 0;
+
+    while(curr != NULL && cnt < k)
+    {
+        next = curr->next;
+        curr->next = prev;
+        prev=curr;
+        curr=next;
+        cnt++;
+    }
+
+    // step 2 = recursion dekh lenga
+    if(next!=NULL)
+    {
+        head->next = kReverse(next,k);
+    }
+
+    //return head reverse list 
+    return prev; 
+*/
+
+
+/*          
         // step 2 = recursion dekh lenga
     if(next!=NULL)
     {
@@ -38,12 +67,26 @@ Super Important Patterns (Yaad rakhna)
     }
         focous on such cases
 
-        // get mid 
+                            check palindrome
+        // get mid
         Node* middle = getMid(head);
-        
-        //  reverse list after middle
         Node* temp = middle->next;
         middle->next = reverse(temp);
+
+        Node* head1 = head;
+        Node* head2 = middle->next;
+
+        while(head2 !=NULL)
+        {
+            if(head1->data != head2->data)
+            {
+                return false;
+            }
+        }
+
+        temp = middle->next;
+        middle->next = reverse(head);
+        return true;
 */
 
 /*
@@ -95,4 +138,9 @@ Node* getMid(Node* head)
             return slow;
         }
     }
+*/
+
+/*
+ how to delete node from end
+ here main focous on how 2 pointer works
 */
