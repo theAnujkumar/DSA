@@ -34,7 +34,7 @@ Node* pairsSwap(Node* head)
     Node* prev = NULL;
     Node* curr = head;
 
-    Node* head = head->next;
+    head = head->next;
 
     while(curr && curr->next)
     {

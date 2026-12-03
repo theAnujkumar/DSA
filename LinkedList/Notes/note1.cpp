@@ -144,3 +144,24 @@ Node* getMid(Node* head)
  how to delete node from end
  here main focous on how 2 pointer works
 */
+
+/*
+Node* pairsSwap(Node *head)
+{
+
+    if(head == NULL || head->next == NULL)
+    {
+        return head;
+    }
+
+    Node* first = head;
+    Node* second = head->next;
+
+    // change pointers of 1,2
+    // 3,4 ka recursive khud solve kar dega
+    first->next = pairsSwap(second->next);
+    second->next = first;
+
+    return second;
+}
+*/
