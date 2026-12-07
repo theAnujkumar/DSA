@@ -70,6 +70,13 @@ int main()
 
     cout << "last occurence of 3 is at index " << lastOccur(arr , 9  ,3) << endl;
 
+    // if target element is absent return -1
+    if(first==-1)
+    {
+        cout << -1;
+        return 0;
+    }
+
     int ans = last-first+1;
     cout << "total occurence of 3 is " << ans << endl;
 
