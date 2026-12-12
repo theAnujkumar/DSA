@@ -54,6 +54,41 @@ node* buildTree(vector<string> &nodes)
     
 }
 
+int minDepth(node* root)
+{
+    if(root == NULL)
+    {
+        return 0;
+    }
+    queue<pair<node*,int>> q;
+    q.push({root,1});
+
+    while(!q.empty())
+    {
+        auto curr = q.front();
+        q.pop();
+
+        node* temp = curr.first;
+        int depth = curr.second;
+
+        if(temp->left == NULL && temp->right == NULL)
+        {
+            return depth;
+        }
+
+        if(temp->left)
+        {
+            q.push({temp->left,depth+1});
+        }
+
+        if(temp->right)
+        {
+            q.push({temp->right,depth+1});
+        }
+    }
+    return 0;
+}
+
 
 int main()
 {
